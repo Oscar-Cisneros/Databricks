@@ -1,0 +1,10 @@
+REGEX
+
+[a-zA-Z]--- upper and lower cases 
+\s --Spaces allowe
+$ -- must end with 
++ -- at least 1 time but it can be more 
+{} --- apecify the number of times , use + if this criteria is not needed 
+{1,4} --- range allow for characters
+[^a-zA-z0-9] -- denny eerything within those parameters
+[a-z\.\-_]+ --allowing those carachters to show up after a username 
